@@ -2,7 +2,7 @@
 """
 Sales Coach Auto-Mailer (Excel version)
 
-Reads (sheet "Agents"): weekly/monthly target + achieved sales per agent.
+#Reads (sheet "Agents"): weekly/monthly target + achieved sales per agent.
 Calculates the percentages, decides a status from the WEEKLY result, and emails each agent
 a personal message built from their exact numbers, ending with a motivational closing line.
 Also sends YOU (the coach) a one-page summary of who needs attention.
